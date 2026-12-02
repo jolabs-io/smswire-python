@@ -55,6 +55,7 @@ class Otp(TypedDict):
     to: str
     expires_at: str
     message_id: str
+    phone_online: bool
 
 
 class _OtpVerificationRequired(TypedDict):
